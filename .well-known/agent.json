@@ -1,0 +1,135 @@
+{
+  "protocolVersion": "0.2.5",
+  "name": "4MIDABLE CURRCEES LLC",
+  "description": "4MIDABLE CURRCEES LLC builds deterministic, zero-mock multi-agent guardrail runtimes, payment rail diagnostics, and rapid reliability engineering sprints designed for edge and ARM64 environments.",
+  "url": "https://shaunperkins511-design.github.io/vemar/",
+  "documentationUrl": "https://shaunperkins511-design.github.io/vemar/llms-full.txt",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "4MIDABLE CURRCEES LLC",
+    "url": "https://github.com/shaunperkins511-design/vemar"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "skills": [
+    {
+      "id": "edge-multi-agent-guardrails",
+      "name": "Edge Multi-Agent Guardrails (VEMAR)",
+      "description": "Open-source deterministic guardrail and verification runtime for multi-agent execution on edge and ARM64 devices.",
+      "tags": [
+        "a2a",
+        "guardrails",
+        "multi-agent",
+        "arm64",
+        "edge",
+        "python-stdlib"
+      ],
+      "url": "https://github.com/shaunperkins511-design/vemar"
+    },
+    {
+      "id": "payment-rail-diagnostics",
+      "name": "Payment Rail Diagnostics",
+      "description": "Fixed-scope technical diagnostic covering webhook integrity, idempotency, settlement state machines, and rail reliability.",
+      "tags": [
+        "payments",
+        "webhooks",
+        "diagnostics",
+        "reliability",
+        "stripe"
+      ],
+      "url": "https://buy.stripe.com/eVq4gy2F31Y96o2428d7q01"
+    },
+    {
+      "id": "48h-reliability-sprint",
+      "name": "48-Hour Reliability Sprint",
+      "description": "Focused 48-hour engineering sprint to harden critical payment rails, agent guardrails, or automation pipelines.",
+      "tags": [
+        "sprint",
+        "reliability",
+        "hardening",
+        "automation"
+      ],
+      "url": "https://buy.stripe.com/28EaEW93r0U5aEi1U0d7q02"
+    },
+    {
+      "id": "nebula-650-pro",
+      "name": "NEBULA-650 Pro",
+      "description": "Configurable catalog slot for NEBULA-650 Pro multi-agent orchestration distribution. Verify Stripe line_items before publishing label and price.",
+      "tags": [
+        "nebula-650",
+        "orchestration",
+        "multi-agent"
+      ],
+      "url": "https://github.com/shaunperkins511-design/vemar"
+    }
+  ],
+  "offers": [
+    {
+      "id": "diagnostic-250",
+      "name": "4MIDABLE CURRCEES LLC \u2014 Read-Only Diagnostic Audit ($250)",
+      "status": "confirmed",
+      "price": 250,
+      "currency": "USD",
+      "checkoutUrl": "https://buy.stripe.com/eVq4gy2F31Y96o2428d7q01"
+    },
+    {
+      "id": "sprint-500",
+      "name": "4MIDABLE CURRCEES LLC \u2014 Fixed 48-Hour Build & Audit Sprint ($500)",
+      "status": "confirmed",
+      "price": 500,
+      "currency": "USD",
+      "checkoutUrl": "https://buy.stripe.com/28EaEW93r0U5aEi1U0d7q02"
+    },
+    {
+      "id": "pending-stripe-slot-1",
+      "name": "NEBULA-650 Pro",
+      "status": "confirmed",
+      "price": 199,
+      "currency": "USD",
+      "checkoutUrl": "https://buy.stripe.com/eVq3cubbzdGR7s6gOUd7q05"
+    },
+    {
+      "id": "pending-stripe-slot-2",
+      "name": "48-Hour Remediation Sprint",
+      "status": "confirmed",
+      "price": 500,
+      "currency": "USD",
+      "checkoutUrl": "https://buy.stripe.com/28E28qdjHcCN27M2Y4d7q04"
+    },
+    {
+      "id": "pending-stripe-slot-3",
+      "name": "Architecture & Payment Rail Diagnostic",
+      "status": "confirmed",
+      "price": 250,
+      "currency": "USD",
+      "checkoutUrl": "https://buy.stripe.com/7sY9ASenL46h5jYbuAd7q03"
+    },
+    {
+      "id": "plink_1Um2c8AsXqs4iEAZTwwJ65aa",
+      "name": "OSINT Intelligence Brief (Lead #7)",
+      "status": "confirmed",
+      "price": 500,
+      "currency": "USD",
+      "checkoutUrl": "https://buy.stripe.com/6oU00i3J7byJ8wa8iod7q00"
+    }
+  ],
+  "unverifiedOfferSlotsCount": 0,
+  "discovery": {
+    "llmsTxt": "https://shaunperkins511-design.github.io/vemar/llms.txt",
+    "llmsFullTxt": "https://shaunperkins511-design.github.io/vemar/llms-full.txt",
+    "x402Manifest": "https://shaunperkins511-design.github.io/vemar/.well-known/x402.json",
+    "sitemap": "https://shaunperkins511-design.github.io/vemar/sitemap.xml",
+    "repository": "https://github.com/shaunperkins511-design/vemar"
+  }
+}

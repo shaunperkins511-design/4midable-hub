@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Allow: /.well-known/
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://shaunperkins511-design.github.io/vemar/sitemap.xml

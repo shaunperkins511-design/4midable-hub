@@ -1,0 +1,76 @@
+{
+  "x402Version": "1.0",
+  "organization": "4MIDABLE CURRCEES LLC",
+  "mode": "configurable",
+  "endpointBase": null,
+  "notes": "No static wallet balances or unverified payment hashes are published. Populate x402_endpoint_base and verified network fields when an x402 gateway is live.",
+  "supportedNetworks": [],
+  "discoveryEndpoints": {
+    "agentCard": "https://shaunperkins511-design.github.io/vemar/.well-known/agent.json",
+    "x402Manifest": "https://shaunperkins511-design.github.io/vemar/.well-known/x402.json",
+    "llmsTxt": "https://shaunperkins511-design.github.io/vemar/llms.txt",
+    "llmsFullTxt": "https://shaunperkins511-design.github.io/vemar/llms-full.txt",
+    "repository": "https://github.com/shaunperkins511-design/vemar"
+  },
+  "resources": [
+    {
+      "id": "diagnostic-250",
+      "method": "GET",
+      "path": "/.well-known/agent.json",
+      "description": "Public A2A Agent Card (free discovery endpoint).",
+      "payment_required": false
+    },
+    {
+      "id": "catalog-checkout-fallback",
+      "method": "GET",
+      "path": "/llms-full.txt",
+      "description": "Full plain-markdown catalog with confirmed Stripe checkout links.",
+      "payment_required": false
+    }
+  ],
+  "confirmedStripeOffers": [
+    {
+      "id": "diagnostic-250",
+      "name": "4MIDABLE CURRCEES LLC \u2014 Read-Only Diagnostic Audit ($250)",
+      "priceUsd": 250,
+      "currency": "USD",
+      "checkoutUrl": "https://buy.stripe.com/eVq4gy2F31Y96o2428d7q01"
+    },
+    {
+      "id": "sprint-500",
+      "name": "4MIDABLE CURRCEES LLC \u2014 Fixed 48-Hour Build & Audit Sprint ($500)",
+      "priceUsd": 500,
+      "currency": "USD",
+      "checkoutUrl": "https://buy.stripe.com/28EaEW93r0U5aEi1U0d7q02"
+    },
+    {
+      "id": "pending-stripe-slot-1",
+      "name": "NEBULA-650 Pro",
+      "priceUsd": 199,
+      "currency": "USD",
+      "checkoutUrl": "https://buy.stripe.com/eVq3cubbzdGR7s6gOUd7q05"
+    },
+    {
+      "id": "pending-stripe-slot-2",
+      "name": "48-Hour Remediation Sprint",
+      "priceUsd": 500,
+      "currency": "USD",
+      "checkoutUrl": "https://buy.stripe.com/28E28qdjHcCN27M2Y4d7q04"
+    },
+    {
+      "id": "pending-stripe-slot-3",
+      "name": "Architecture & Payment Rail Diagnostic",
+      "priceUsd": 250,
+      "currency": "USD",
+      "checkoutUrl": "https://buy.stripe.com/7sY9ASenL46h5jYbuAd7q03"
+    },
+    {
+      "id": "plink_1Um2c8AsXqs4iEAZTwwJ65aa",
+      "name": "OSINT Intelligence Brief (Lead #7)",
+      "priceUsd": 500,
+      "currency": "USD",
+      "checkoutUrl": "https://buy.stripe.com/6oU00i3J7byJ8wa8iod7q00"
+    }
+  ],
+  "pendingVerificationSlots": []
+}

@@ -1,0 +1,22 @@
+# 4MIDABLE CURRCEES LLC
+
+> Edge multi-agent guardrails, payment rail diagnostics, and 48-hour reliability sprints.
+
+4MIDABLE CURRCEES LLC builds deterministic, zero-mock multi-agent guardrail runtimes, payment rail diagnostics, and rapid reliability engineering sprints designed for edge and ARM64 environments.
+
+## Confirmed Offers
+- [4MIDABLE CURRCEES LLC — Read-Only Diagnostic Audit ($250)](https://buy.stripe.com/eVq4gy2F31Y96o2428d7q01): $250 USD — Synced directly from Stripe Payment Link (one time).
+- [4MIDABLE CURRCEES LLC — Fixed 48-Hour Build & Audit Sprint ($500)](https://buy.stripe.com/28EaEW93r0U5aEi1U0d7q02): $500 USD — Synced directly from Stripe Payment Link (one time).
+- [NEBULA-650 Pro](https://buy.stripe.com/eVq3cubbzdGR7s6gOUd7q05): $199 USD — Synced directly from Stripe Payment Link (one time).
+- [48-Hour Remediation Sprint](https://buy.stripe.com/28E28qdjHcCN27M2Y4d7q04): $500 USD — Synced directly from Stripe Payment Link (one time).
+- [Architecture & Payment Rail Diagnostic](https://buy.stripe.com/7sY9ASenL46h5jYbuAd7q03): $250 USD — Synced directly from Stripe Payment Link (one time).
+- [OSINT Intelligence Brief (Lead #7)](https://buy.stripe.com/6oU00i3J7byJ8wa8iod7q00): $500 USD — Synced directly from active Stripe Payment Link.
+
+## Open Source
+- [VEMAR](https://github.com/shaunperkins511-design/vemar): Open-source edge multi-agent guardrail runtime built for transparent, auditable, zero-mock execution.
+
+## Machine-Readable Discovery
+- [A2A Agent Card](https://shaunperkins511-design.github.io/vemar/.well-known/agent.json): Capabilities, skills, and verified links
+- [x402 Catalog Manifest](https://shaunperkins511-design.github.io/vemar/.well-known/x402.json): Configurable x402 discovery manifest
+- [Full LLM Index](https://shaunperkins511-design.github.io/vemar/llms-full.txt): Detailed product specs and deliverables
+- [Sitemap](https://shaunperkins511-design.github.io/vemar/sitemap.xml): XML sitemap
