@@ -8,10 +8,21 @@
   "discoveryEndpoints": {
     "agentCard": "https://shaunperkins511-design.github.io/vemar/.well-known/agent.json",
     "x402Manifest": "https://shaunperkins511-design.github.io/vemar/.well-known/x402.json",
+    "openapi": "https://shaunperkins511-design.github.io/vemar/openapi.json",
+    "feedXml": "https://shaunperkins511-design.github.io/vemar/feed.xml",
     "llmsTxt": "https://shaunperkins511-design.github.io/vemar/llms.txt",
     "llmsFullTxt": "https://shaunperkins511-design.github.io/vemar/llms-full.txt",
+    "sitemap": "https://shaunperkins511-design.github.io/vemar/sitemap.xml",
     "repository": "https://github.com/shaunperkins511-design/vemar"
   },
+  "pages": [
+    "https://shaunperkins511-design.github.io/vemar/",
+    "https://shaunperkins511-design.github.io/vemar/diagnostic/",
+    "https://shaunperkins511-design.github.io/vemar/sprint/",
+    "https://shaunperkins511-design.github.io/vemar/nebula-650-pro/",
+    "https://shaunperkins511-design.github.io/vemar/vemar/",
+    "https://shaunperkins511-design.github.io/vemar/ecocharge/"
+  ],
   "resources": [
     {
       "id": "diagnostic-250",
@@ -45,28 +56,28 @@
     },
     {
       "id": "pending-stripe-slot-1",
-      "name": "NEBULA-650 Pro",
+      "name": "NEBULA-650 Pro ($199)",
       "priceUsd": 199,
       "currency": "USD",
       "checkoutUrl": "https://buy.stripe.com/eVq3cubbzdGR7s6gOUd7q05"
     },
     {
       "id": "pending-stripe-slot-2",
-      "name": "48-Hour Remediation Sprint",
+      "name": "48-Hour Remediation Sprint ($500)",
       "priceUsd": 500,
       "currency": "USD",
       "checkoutUrl": "https://buy.stripe.com/28E28qdjHcCN27M2Y4d7q04"
     },
     {
       "id": "pending-stripe-slot-3",
-      "name": "Architecture & Payment Rail Diagnostic",
+      "name": "Architecture & Payment Rail Diagnostic ($250)",
       "priceUsd": 250,
       "currency": "USD",
       "checkoutUrl": "https://buy.stripe.com/7sY9ASenL46h5jYbuAd7q03"
     },
     {
       "id": "plink_1Um2c8AsXqs4iEAZTwwJ65aa",
-      "name": "OSINT Intelligence Brief (Lead #7)",
+      "name": "OSINT Intelligence Brief (Lead #7) ($500)",
       "priceUsd": 500,
       "currency": "USD",
       "checkoutUrl": "https://buy.stripe.com/6oU00i3J7byJ8wa8iod7q00"

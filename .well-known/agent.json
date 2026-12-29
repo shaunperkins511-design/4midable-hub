@@ -74,6 +74,14 @@
       "url": "https://github.com/shaunperkins511-design/vemar"
     }
   ],
+  "pages": {
+    "Home": "https://shaunperkins511-design.github.io/vemar/",
+    "Diagnostic": "https://shaunperkins511-design.github.io/vemar/diagnostic/",
+    "48h Sprint": "https://shaunperkins511-design.github.io/vemar/sprint/",
+    "NEBULA-650 Pro": "https://shaunperkins511-design.github.io/vemar/nebula-650-pro/",
+    "VEMAR": "https://shaunperkins511-design.github.io/vemar/vemar/",
+    "EcoCharge Hub": "https://shaunperkins511-design.github.io/vemar/ecocharge/"
+  },
   "offers": [
     {
       "id": "diagnostic-250",
@@ -81,7 +89,8 @@
       "status": "confirmed",
       "price": 250,
       "currency": "USD",
-      "checkoutUrl": "https://buy.stripe.com/eVq4gy2F31Y96o2428d7q01"
+      "checkoutUrl": "https://buy.stripe.com/eVq4gy2F31Y96o2428d7q01",
+      "pageUrl": "https://shaunperkins511-design.github.io/vemar/"
     },
     {
       "id": "sprint-500",
@@ -89,43 +98,50 @@
       "status": "confirmed",
       "price": 500,
       "currency": "USD",
-      "checkoutUrl": "https://buy.stripe.com/28EaEW93r0U5aEi1U0d7q02"
+      "checkoutUrl": "https://buy.stripe.com/28EaEW93r0U5aEi1U0d7q02",
+      "pageUrl": "https://shaunperkins511-design.github.io/vemar/"
     },
     {
       "id": "pending-stripe-slot-1",
-      "name": "NEBULA-650 Pro",
+      "name": "NEBULA-650 Pro ($199)",
       "status": "confirmed",
       "price": 199,
       "currency": "USD",
-      "checkoutUrl": "https://buy.stripe.com/eVq3cubbzdGR7s6gOUd7q05"
+      "checkoutUrl": "https://buy.stripe.com/eVq3cubbzdGR7s6gOUd7q05",
+      "pageUrl": "https://shaunperkins511-design.github.io/vemar/"
     },
     {
       "id": "pending-stripe-slot-2",
-      "name": "48-Hour Remediation Sprint",
+      "name": "48-Hour Remediation Sprint ($500)",
       "status": "confirmed",
       "price": 500,
       "currency": "USD",
-      "checkoutUrl": "https://buy.stripe.com/28E28qdjHcCN27M2Y4d7q04"
+      "checkoutUrl": "https://buy.stripe.com/28E28qdjHcCN27M2Y4d7q04",
+      "pageUrl": "https://shaunperkins511-design.github.io/vemar/"
     },
     {
       "id": "pending-stripe-slot-3",
-      "name": "Architecture & Payment Rail Diagnostic",
+      "name": "Architecture & Payment Rail Diagnostic ($250)",
       "status": "confirmed",
       "price": 250,
       "currency": "USD",
-      "checkoutUrl": "https://buy.stripe.com/7sY9ASenL46h5jYbuAd7q03"
+      "checkoutUrl": "https://buy.stripe.com/7sY9ASenL46h5jYbuAd7q03",
+      "pageUrl": "https://shaunperkins511-design.github.io/vemar/"
     },
     {
       "id": "plink_1Um2c8AsXqs4iEAZTwwJ65aa",
-      "name": "OSINT Intelligence Brief (Lead #7)",
+      "name": "OSINT Intelligence Brief (Lead #7) ($500)",
       "status": "confirmed",
       "price": 500,
       "currency": "USD",
-      "checkoutUrl": "https://buy.stripe.com/6oU00i3J7byJ8wa8iod7q00"
+      "checkoutUrl": "https://buy.stripe.com/6oU00i3J7byJ8wa8iod7q00",
+      "pageUrl": "https://shaunperkins511-design.github.io/vemar/"
     }
   ],
   "unverifiedOfferSlotsCount": 0,
   "discovery": {
+    "openapi": "https://shaunperkins511-design.github.io/vemar/openapi.json",
+    "feedXml": "https://shaunperkins511-design.github.io/vemar/feed.xml",
     "llmsTxt": "https://shaunperkins511-design.github.io/vemar/llms.txt",
     "llmsFullTxt": "https://shaunperkins511-design.github.io/vemar/llms-full.txt",
     "x402Manifest": "https://shaunperkins511-design.github.io/vemar/.well-known/x402.json",

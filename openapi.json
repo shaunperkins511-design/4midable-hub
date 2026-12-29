@@ -1,0 +1,142 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "4MIDABLE CURRCEES LLC Discovery Catalog API",
+    "version": "1.0.0",
+    "description": "Read-only static catalog and A2A discovery specification. Zero auth, zero tracking, zero mutations."
+  },
+  "servers": [
+    {
+      "url": "https://shaunperkins511-design.github.io/vemar",
+      "description": "GitHub Pages static HTTPS hub"
+    }
+  ],
+  "paths": {
+    "/.well-known/agent.json": {
+      "get": {
+        "summary": "A2A Agent Card",
+        "operationId": "getAgentCard",
+        "responses": {
+          "200": {
+            "description": "A2A Agent Card JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/.well-known/x402.json": {
+      "get": {
+        "summary": "x402 Discovery Manifest",
+        "operationId": "getX402Manifest",
+        "responses": {
+          "200": {
+            "description": "Configurable x402 catalog manifest",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/openapi.json": {
+      "get": {
+        "summary": "OpenAPI 3.1 Catalog Spec",
+        "operationId": "getOpenApiSpec",
+        "responses": {
+          "200": {
+            "description": "OpenAPI specification JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/feed.xml": {
+      "get": {
+        "summary": "RSS 2.0 Offers & Releases Feed",
+        "operationId": "getRssFeed",
+        "responses": {
+          "200": {
+            "description": "RSS 2.0 XML feed",
+            "content": {
+              "application/rss+xml": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "summary": "Concise LLM Discovery Index",
+        "operationId": "getLlmsTxt",
+        "responses": {
+          "200": {
+            "description": "Plain-markdown LLM index",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "summary": "Full LLM Discovery Catalog",
+        "operationId": "getLlmsFullTxt",
+        "responses": {
+          "200": {
+            "description": "Expanded plain-markdown LLM catalog",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "summary": "XML Sitemap",
+        "operationId": "getSitemapXml",
+        "responses": {
+          "200": {
+            "description": "Sitemap XML",
+            "content": {
+              "application/xml": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

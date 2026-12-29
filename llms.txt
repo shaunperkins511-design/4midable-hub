@@ -4,19 +4,29 @@
 
 4MIDABLE CURRCEES LLC builds deterministic, zero-mock multi-agent guardrail runtimes, payment rail diagnostics, and rapid reliability engineering sprints designed for edge and ARM64 environments.
 
+## Hub Pages
+- [Home](https://shaunperkins511-design.github.io/vemar/)
+- [Diagnostic](https://shaunperkins511-design.github.io/vemar/diagnostic/)
+- [48h Sprint](https://shaunperkins511-design.github.io/vemar/sprint/)
+- [NEBULA-650 Pro](https://shaunperkins511-design.github.io/vemar/nebula-650-pro/)
+- [VEMAR](https://shaunperkins511-design.github.io/vemar/vemar/)
+- [EcoCharge Hub](https://shaunperkins511-design.github.io/vemar/ecocharge/)
+
 ## Confirmed Offers
-- [4MIDABLE CURRCEES LLC — Read-Only Diagnostic Audit ($250)](https://buy.stripe.com/eVq4gy2F31Y96o2428d7q01): $250 USD — Synced directly from Stripe Payment Link (one time).
-- [4MIDABLE CURRCEES LLC — Fixed 48-Hour Build & Audit Sprint ($500)](https://buy.stripe.com/28EaEW93r0U5aEi1U0d7q02): $500 USD — Synced directly from Stripe Payment Link (one time).
-- [NEBULA-650 Pro](https://buy.stripe.com/eVq3cubbzdGR7s6gOUd7q05): $199 USD — Synced directly from Stripe Payment Link (one time).
-- [48-Hour Remediation Sprint](https://buy.stripe.com/28E28qdjHcCN27M2Y4d7q04): $500 USD — Synced directly from Stripe Payment Link (one time).
-- [Architecture & Payment Rail Diagnostic](https://buy.stripe.com/7sY9ASenL46h5jYbuAd7q03): $250 USD — Synced directly from Stripe Payment Link (one time).
-- [OSINT Intelligence Brief (Lead #7)](https://buy.stripe.com/6oU00i3J7byJ8wa8iod7q00): $500 USD — Synced directly from active Stripe Payment Link.
+- [4MIDABLE CURRCEES LLC — Read-Only Diagnostic Audit ($250)](https://buy.stripe.com/eVq4gy2F31Y96o2428d7q01): Synced directly from Stripe Payment Link (one time).
+- [4MIDABLE CURRCEES LLC — Fixed 48-Hour Build & Audit Sprint ($500)](https://buy.stripe.com/28EaEW93r0U5aEi1U0d7q02): Synced directly from Stripe Payment Link (one time).
+- [NEBULA-650 Pro ($199)](https://buy.stripe.com/eVq3cubbzdGR7s6gOUd7q05): Synced directly from Stripe Payment Link (one time).
+- [48-Hour Remediation Sprint ($500)](https://buy.stripe.com/28E28qdjHcCN27M2Y4d7q04): Synced directly from Stripe Payment Link (one time).
+- [Architecture & Payment Rail Diagnostic ($250)](https://buy.stripe.com/7sY9ASenL46h5jYbuAd7q03): Synced directly from Stripe Payment Link (one time).
+- [OSINT Intelligence Brief (Lead #7) ($500)](https://buy.stripe.com/6oU00i3J7byJ8wa8iod7q00): Synced directly from active Stripe Payment Link.
 
 ## Open Source
 - [VEMAR](https://github.com/shaunperkins511-design/vemar): Open-source edge multi-agent guardrail runtime built for transparent, auditable, zero-mock execution.
 
 ## Machine-Readable Discovery
-- [A2A Agent Card](https://shaunperkins511-design.github.io/vemar/.well-known/agent.json): Capabilities, skills, and verified links
-- [x402 Catalog Manifest](https://shaunperkins511-design.github.io/vemar/.well-known/x402.json): Configurable x402 discovery manifest
-- [Full LLM Index](https://shaunperkins511-design.github.io/vemar/llms-full.txt): Detailed product specs and deliverables
-- [Sitemap](https://shaunperkins511-design.github.io/vemar/sitemap.xml): XML sitemap
+- [A2A Agent Card](https://shaunperkins511-design.github.io/vemar/.well-known/agent.json)
+- [x402 Catalog Manifest](https://shaunperkins511-design.github.io/vemar/.well-known/x402.json)
+- [OpenAPI 3.1 Spec](https://shaunperkins511-design.github.io/vemar/openapi.json)
+- [RSS 2.0 Feed](https://shaunperkins511-design.github.io/vemar/feed.xml)
+- [Full LLM Index](https://shaunperkins511-design.github.io/vemar/llms-full.txt)
+- [Sitemap](https://shaunperkins511-design.github.io/vemar/sitemap.xml)
