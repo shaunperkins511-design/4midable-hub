@@ -1,10 +1,19 @@
 {
   "x402Version": "1.0",
   "organization": "4MIDABLE CURRCEES LLC",
-  "mode": "configurable",
+  "mode": "direct_base_usdc",
   "endpointBase": null,
   "notes": "No static wallet balances or unverified payment hashes are published. Populate x402_endpoint_base and verified network fields when an x402 gateway is live.",
-  "supportedNetworks": [],
+  "supportedNetworks": [
+    {
+      "name": "Base Mainnet",
+      "chainId": 8453,
+      "asset": "USDC",
+      "tokenContract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "decimals": 6,
+      "recipient": "0x843eCaf78927a1498Ff7c1b06eA9CFca14c6fBe7"
+    }
+  ],
   "discoveryEndpoints": {
     "agentCard": "https://shaunperkins511-design.github.io/vemar/.well-known/agent.json",
     "x402Manifest": "https://shaunperkins511-design.github.io/vemar/.well-known/x402.json",
@@ -13,7 +22,9 @@
     "llmsTxt": "https://shaunperkins511-design.github.io/vemar/llms.txt",
     "llmsFullTxt": "https://shaunperkins511-design.github.io/vemar/llms-full.txt",
     "sitemap": "https://shaunperkins511-design.github.io/vemar/sitemap.xml",
-    "repository": "https://github.com/shaunperkins511-design/vemar"
+    "repository": "https://github.com/shaunperkins511-design/vemar",
+    "dataOffersPage": "https://shaunperkins511-design.github.io/4midable-hub/data-offers/",
+    "dataOffersJson": "https://shaunperkins511-design.github.io/4midable-hub/data-offers/offers.json"
   },
   "pages": [
     "https://shaunperkins511-design.github.io/vemar/",
@@ -83,5 +94,56 @@
       "checkoutUrl": "https://buy.stripe.com/6oU00i3J7byJ8wa8iod7q00"
     }
   ],
-  "pendingVerificationSlots": []
+  "pendingVerificationSlots": [],
+  "escrow": false,
+  "directUsdcOffers": [
+    {
+      "id": "raw-corpus-nonexclusive-license",
+      "name": "Non-Exclusive Raw Corpus License",
+      "pricing_mode": "rfq_range",
+      "price_range_usdc": "2500-15000",
+      "min_atomic_6dec": "2500000000",
+      "scope": "~184K LOC / 960 files; scrubbed 4midable_clean_sample_v1.tar.gz on verified payment"
+    },
+    {
+      "id": "eval-security-agent-benchmark-pack",
+      "name": "Eval-Ready Security & Agent Benchmark Pack",
+      "pricing_mode": "rfq_range",
+      "price_range_usdc": "15000-50000",
+      "min_atomic_6dec": "15000000000",
+      "scope": "VEMAR Ed25519 gates, ClawSwarm 650, PQC ML-KEM-1024/ML-DSA-87, HMAC/Base reconciliation tests & rubrics"
+    },
+    {
+      "id": "live-diagnostic-audit-usdc",
+      "name": "Live Diagnostic Audit (Direct USDC)",
+      "pricing_mode": "fixed",
+      "price_usdc": 250,
+      "amount_atomic_6dec": "250000000",
+      "eip681_uri": "ethereum:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913@8453/transfer?address=0x843eCaf78927a1498Ff7c1b06eA9CFca14c6fBe7&uint256=250000000"
+    },
+    {
+      "id": "fixed-48h-sprint-usdc",
+      "name": "Fixed 48-Hour Build & Audit Sprint (Direct USDC)",
+      "pricing_mode": "fixed",
+      "price_usdc": 500,
+      "amount_atomic_6dec": "500000000",
+      "eip681_uri": "ethereum:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913@8453/transfer?address=0x843eCaf78927a1498Ff7c1b06eA9CFca14c6fBe7&uint256=500000000"
+    },
+    {
+      "id": "nebula-650-pro-usdc",
+      "name": "NEBULA-650 Pro (Direct USDC)",
+      "pricing_mode": "fixed",
+      "price_usdc": 49,
+      "amount_atomic_6dec": "49000000",
+      "eip681_uri": "ethereum:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913@8453/transfer?address=0x843eCaf78927a1498Ff7c1b06eA9CFca14c6fBe7&uint256=49000000"
+    },
+    {
+      "id": "nebula-650-pro-enterprise-usdc",
+      "name": "NEBULA-650 Pro Enterprise Tier (Direct USDC)",
+      "pricing_mode": "fixed",
+      "price_usdc": 199,
+      "amount_atomic_6dec": "199000000",
+      "eip681_uri": "ethereum:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913@8453/transfer?address=0x843eCaf78927a1498Ff7c1b06eA9CFca14c6fBe7&uint256=199000000"
+    }
+  ]
 }

@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "organization": "4MIDABLE CURRCEES LLC",
+  "settlement_model": "non_custodial_peer_to_peer_direct",
+  "escrow": false,
+  "network": {
+    "name": "Base Mainnet",
+    "chain_id": 8453,
+    "token_symbol": "USDC",
+    "token_contract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "decimals": 6,
+    "treasury_address": "0x843eCaf78927a1498Ff7c1b06eA9CFca14c6fBe7"
+  },
+  "offers": [
+    {
+      "id": "raw-corpus-nonexclusive-license",
+      "name": "Non-Exclusive Raw Corpus License",
+      "pricing_mode": "rfq_range",
+      "price_range_usdc": "2500-15000",
+      "min_atomic_6dec": "2500000000",
+      "scope": "~184K LOC / 960 files; scrubbed 4midable_clean_sample_v1.tar.gz on verified payment"
+    },
+    {
+      "id": "eval-security-agent-benchmark-pack",
+      "name": "Eval-Ready Security & Agent Benchmark Pack",
+      "pricing_mode": "rfq_range",
+      "price_range_usdc": "15000-50000",
+      "min_atomic_6dec": "15000000000",
+      "scope": "VEMAR Ed25519 gates, ClawSwarm 650, PQC ML-KEM-1024/ML-DSA-87, HMAC/Base reconciliation tests & rubrics"
+    },
+    {
+      "id": "live-diagnostic-audit-usdc",
+      "name": "Live Diagnostic Audit (Direct USDC)",
+      "pricing_mode": "fixed",
+      "price_usdc": 250,
+      "amount_atomic_6dec": "250000000",
+      "eip681_uri": "ethereum:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913@8453/transfer?address=0x843eCaf78927a1498Ff7c1b06eA9CFca14c6fBe7&uint256=250000000"
+    },
+    {
+      "id": "fixed-48h-sprint-usdc",
+      "name": "Fixed 48-Hour Build & Audit Sprint (Direct USDC)",
+      "pricing_mode": "fixed",
+      "price_usdc": 500,
+      "amount_atomic_6dec": "500000000",
+      "eip681_uri": "ethereum:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913@8453/transfer?address=0x843eCaf78927a1498Ff7c1b06eA9CFca14c6fBe7&uint256=500000000"
+    },
+    {
+      "id": "nebula-650-pro-usdc",
+      "name": "NEBULA-650 Pro (Direct USDC)",
+      "pricing_mode": "fixed",
+      "price_usdc": 49,
+      "amount_atomic_6dec": "49000000",
+      "eip681_uri": "ethereum:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913@8453/transfer?address=0x843eCaf78927a1498Ff7c1b06eA9CFca14c6fBe7&uint256=49000000"
+    },
+    {
+      "id": "nebula-650-pro-enterprise-usdc",
+      "name": "NEBULA-650 Pro Enterprise Tier (Direct USDC)",
+      "pricing_mode": "fixed",
+      "price_usdc": 199,
+      "amount_atomic_6dec": "199000000",
+      "eip681_uri": "ethereum:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913@8453/transfer?address=0x843eCaf78927a1498Ff7c1b06eA9CFca14c6fBe7&uint256=199000000"
+    }
+  ]
+}
