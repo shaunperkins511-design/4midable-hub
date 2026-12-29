@@ -147,5 +147,9 @@
     "x402Manifest": "https://shaunperkins511-design.github.io/vemar/.well-known/x402.json",
     "sitemap": "https://shaunperkins511-design.github.io/vemar/sitemap.xml",
     "repository": "https://github.com/shaunperkins511-design/vemar"
+  },
+  "youtube": "https://www.youtube.com/@shaunperkins8410",
+  "links": {
+    "youtube": "https://www.youtube.com/@shaunperkins8410"
   }
 }

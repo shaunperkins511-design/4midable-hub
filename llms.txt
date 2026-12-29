@@ -30,3 +30,6 @@
 - [RSS 2.0 Feed](https://shaunperkins511-design.github.io/vemar/feed.xml)
 - [Full LLM Index](https://shaunperkins511-design.github.io/vemar/llms-full.txt)
 - [Sitemap](https://shaunperkins511-design.github.io/vemar/sitemap.xml)
+
+## Channels
+- YouTube (@shaunperkins8410): https://www.youtube.com/@shaunperkins8410
